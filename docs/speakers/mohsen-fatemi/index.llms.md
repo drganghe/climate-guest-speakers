@@ -44,4 +44,4 @@ PhD Candidate, University of Kansas
 
 Mohsen Fatemi is a doctoral candidate in the School of Public Affairs and Administration at the University of Kansas. His research centers on Energy and Environmental governance, policy, and justice. Additionally, as an urban planner and architect, he has experience in sustainability, climate action planning, and energy efficiency.
 
-  
+\

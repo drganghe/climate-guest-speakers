@@ -40,4 +40,4 @@ I will discuss how I ended up in the privileged, hard but very rewarding positio
 
 Samuel Vaillancourt is with Innovation, Energy & Decarbonization, Siemens Energy. Prior to Siemens, he was with the Innovation, Energy & Decarbonization of Agnico Eagle Mines Limited.
 
-  
+\

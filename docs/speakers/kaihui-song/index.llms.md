@@ -20,7 +20,7 @@ Leveraging subnational capacity for equitable decarbonization
 
 ### Time
 
-Monday, March 3, 2025  
+Monday, March 3, 2025\
 6:00PM - 7:00PM ET
 
 ### Venue

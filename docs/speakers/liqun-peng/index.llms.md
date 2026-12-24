@@ -44,6 +44,6 @@ Dr. Liqun Peng is a postdoctoral researcher in the Energy Technology Area at La
 
 ## Readings
 
-- Peng, Liqun, Yang Guo, Shangwei Liu, Gang He, and Denise L. Mauzerall. 2024. “Subsidizing Grid-Based Electrolytic Hydrogen Will Increase Greenhouse Gas Emissions in Coal Dominated Power Systems.” *Environmental Science & Technology* 58 (12): 5187–95. <https://doi.org/10.1021/acs.est.3c03045>.  
-- Peng, Liqun, Denise L. Mauzerall, Yaofeng D. Zhong, and Gang He. 2023. “Heterogeneous Effects of Battery Storage Deployment Strategies on Decarbonization of Provincial Power Systems in China.” *Nature Communications* 14 (1): 4858. <https://doi.org/10.1038/s41467-023-40337-3>.  
+- Peng, Liqun, Yang Guo, Shangwei Liu, Gang He, and Denise L. Mauzerall. 2024. “Subsidizing Grid-Based Electrolytic Hydrogen Will Increase Greenhouse Gas Emissions in Coal Dominated Power Systems.” *Environmental Science & Technology* 58 (12): 5187–95. <https://doi.org/10.1021/acs.est.3c03045>.\
+- Peng, Liqun, Denise L. Mauzerall, Yaofeng D. Zhong, and Gang He. 2023. “Heterogeneous Effects of Battery Storage Deployment Strategies on Decarbonization of Provincial Power Systems in China.” *Nature Communications* 14 (1): 4858. <https://doi.org/10.1038/s41467-023-40337-3>.\
 - Peng, Liqun, Feiqi Liu, Mi Zhou, Mingwei Li, Qiang Zhang, and Denise L. Mauzerall. 2021. “Alternative-Energy-Vehicles Deployment Delivers Climate, Air Quality, and Health Co-Benefits When Coupled with Decarbonizing Power Generation in China.” *One Earth* 4 (8): 1127–40. <https://doi.org/10.1016/j.oneear.2021.07.007>.

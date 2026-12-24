@@ -20,7 +20,7 @@ Perspectives on energy transition from industry: Renewables and energy storage
 
 ### Time
 
-Monday, March 24, 2025  
+Monday, March 24, 2025\
 6:00PM - 7:00PM ET
 
 ### Venue
